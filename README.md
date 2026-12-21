@@ -1,6 +1,6 @@
 ### Hi there, I'm Shambhavi! 👋
 
-I'm an aspiring developer with a strong foundation in SQL and data concepts, currently building my programming skills with Python and gearing up to take Harvard's CS50 course.
+I'm an aspiring developer with a strong foundation in SQL and data concepts, currently building my programming skills with Python and gearing up to take CS50 course.
 
 #### 🔭 What I'm Up To
 - **Currently Studying:** Python programming and problem-solving.
