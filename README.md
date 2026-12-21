@@ -1,19 +1,21 @@
-### Hi there, I'm Shambhavi! 👋
+Hi there, I'm Shambhavi! 👋
 
-I'm an aspiring developer with a strong foundation in SQL and data concepts, currently building my programming skills with Python and gearing up to take CS50 course.
+I'm an aspiring developer building foundational skills in SQL and Python, focused on learning problem-solving, data analysis, and core computer science concepts.
 
-#### 🔭 What I'm Up To
-- **Currently Studying:** Python programming and problem-solving.
-- **Next Up:** Taking the **CS50** course to dive deeper into computer science fundamentals, Java, Python, and core programming concepts.
-- **Core Strength:** Writing queries, managing databases, and working with foundational data concepts.
+🚀 What I'm Up To
 
-#### 🛠️ Skills & Tools
-- **Languages & Querying:** SQL, Python *(Learning)*, Java & CS Fundamentals *(Up Next via CS50)*
-- **Data & Environments:** Jupyter Notebook, Basic Data Analysis
-- **Developer Tools:** VS Code, Git, GitHub, Node.js
+• Currently Studying: Python programming, problem-solving, and SQL data retrieval (SELECT, FROM, WHERE, filtering).
+• Next Up: Taking Harvard's CS50 course to dive deeper into computer science fundamentals and core programming.
 
-#### 📫 Connect With Me
-- **Email:** shambhavipoddar06@gmail.com
+🛠️ Skills & Tools
+
+• Languages & Querying: Python (Learning), SQL (Basics)
+• Data & Environments: Jupyter Notebook, LibreOffice Base
+• Developer Tools: VS Code, Git, GitHub
+
+📫 Connect With Me
+
+• Email: shambhavipoddar06@gmail.com
 
 <!--
 **shambhavi0986/shambhavi0986** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
