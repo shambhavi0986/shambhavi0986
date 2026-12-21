@@ -14,7 +14,6 @@ I'm an aspiring developer with a strong foundation in SQL and data concepts, cur
 
 #### 📫 Connect With Me
 - **Email:** shambhavipoddar06@gmail.com
--
 
 <!--
 **shambhavi0986/shambhavi0986** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
