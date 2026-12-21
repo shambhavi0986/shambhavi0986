@@ -5,7 +5,7 @@ I'm an aspiring developer building foundational skills in SQL and Python, focuse
 🚀 What I'm Up To
 
 • Currently Studying: Python programming, problem-solving, and SQL data retrieval (SELECT, FROM, WHERE, filtering).
-• Next Up: Taking Harvard's CS50 course to dive deeper into computer science fundamentals and core programming.
+• Next Up: Taking CS50 course to dive deeper into computer science fundamentals and core programming.
 
 🛠️ Skills & Tools
 
