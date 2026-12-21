@@ -11,7 +11,9 @@ I'm an aspiring developer building foundational skills in SQL and Python, focuse
 🛠️ Skills & Tools
 
 • Languages & Querying: Python (Learning), SQL (Basics)
+
 • Data & Environments: Jupyter Notebook, LibreOffice Base
+
 • Developer Tools: VS Code, Git, GitHub
 
 📫 Connect With Me
